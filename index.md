@@ -14,7 +14,7 @@ I enjoy **music**, programming, and playing video games.
 
 ## Favorite Quote
 
-> Practice makes progress.
+> Living with Boredom.
 
 ## C Programming
 
