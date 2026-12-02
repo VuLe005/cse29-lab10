@@ -23,5 +23,5 @@ Here is a simple C program:
 `printf("Hello World!");`
 
 ---
-
+[My Music Page](new.html)
 [UC San Diego](https://ucsd.edu/)
